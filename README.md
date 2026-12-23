@@ -15,8 +15,6 @@ Made entirely in Python (using primarily Pygame).
 
 Made for the project assignment for university course IA4 (2025).
 
-> Feel free to use and modify to your heart's content
-
 # Description
 
 Hex-Wars is a 2D top-down turn-based strategy game where the players fight for being the last on the map.
